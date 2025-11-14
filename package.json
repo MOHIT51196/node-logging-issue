@@ -2,13 +2,10 @@
   "name": "console-latency",
   "version": "1.0.0",
   "main": "server.mjs",
-  "devDependencies": {
-    "loadtest": "^7.1.0"
-  },
   "scripts": {
     "prestart": "node init.mjs",
     "start": "node server.mjs",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "loadtest": "loadtest -n 500 -c 20 --rps 10 http://localhost:8080/products"
   },
   "author": "",
   "license": "ISC",
@@ -16,5 +13,8 @@
   "type": "module",
   "dependencies": {
     "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "loadtest": "^7.1.0"
   }
 }
