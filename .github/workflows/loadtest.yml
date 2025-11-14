@@ -3,6 +3,10 @@ name: Load Test
 on:
   workflow_dispatch:
 
+concurrency:
+  group: loadtest-${{ github.sha }}
+  cancel-in-progress: false
+
 jobs:
   loadtest:
     runs-on: ubuntu-latest
