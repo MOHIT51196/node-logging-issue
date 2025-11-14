@@ -1,4 +1,4 @@
-# Console Latency Demo
+# Node console.log Latency Issue
 
 A simple Node.js Express API server with SQLite database, designed to demonstrate and test console logging latency impacts on performance.
 

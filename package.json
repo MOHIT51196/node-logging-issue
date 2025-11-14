@@ -1,5 +1,5 @@
 {
-  "name": "console-latency",
+  "name": "node-logging-issue",
   "version": "1.0.0",
   "main": "server.mjs",
   "scripts": {
